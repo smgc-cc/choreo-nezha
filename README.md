@@ -2,14 +2,14 @@
 
 # Version
 
-v2.12.1
+v2.12.2
 
 # Releases
 
 ## What's Changed
-* fix(service): show only ping monitors in server latency history / 服务器延时图仅显示 Ping 监控 by @Manoj7ar in https://github.com/nezhahq/nezha/pull/1267
+* Translations update from Hosted Weblate by @weblate in https://github.com/nezhahq/nezha/pull/1269
+* build(deps): bump github.com/go-openapi/swag/yamlutils from 0.26.0 to 0.27.1 by @dependabot[bot] in https://github.com/nezhahq/nezha/pull/1270
+* build(deps): bump github.com/klauspost/compress from 1.19.2 to 1.20.2 by @dependabot[bot] in https://github.com/nezhahq/nezha/pull/1271
 
-## New Contributors
-* @Manoj7ar made their first contribution in https://github.com/nezhahq/nezha/pull/1267
 
-**Full Changelog**: https://github.com/nezhahq/nezha/compare/v2.12.0...v2.12.1
+**Full Changelog**: https://github.com/nezhahq/nezha/compare/v2.12.1...v2.12.2
